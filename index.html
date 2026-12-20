@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Deff 7 Records | Studio, clips et séries au Sénégal</title>
+<meta name="description" content="Deff 7 Records au Sénégal : photographe (mariages, baptêmes, événements), audiovisuel (clips, couverture) et ingénieur du son (prise de son, voix off, mix, mastering).">
+<meta property="og:title" content="Deff 7 Records">
+<meta property="og:description" content="Studio professionnel au Sénégal : musique, clips, séries et films.">
+<meta property="og:image" content="https://i.ytimg.com/vi/belEFjIOsvs/maxresdefault.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0b0b0f;--card:#15151c;--line:#26262f;--txt:#f3f1ea;--mut:#9a9aa6;--gold:#f5b301;--red:#e63946;--green:#1fa463}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--txt);font-family:Inter,system-ui,sans-serif;line-height:1.5}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+header{position:sticky;top:0;z-index:20;background:rgba(11,11,15,.88);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:62px}
+.logo{font-family:'Archivo Black',sans-serif;font-size:20px;letter-spacing:.5px}
+.logo b{color:var(--gold)}
+.nav nav{display:flex;gap:22px;font-size:14px;color:var(--mut)}
+.nav nav a:hover{color:var(--txt)}
+.hero{padding:76px 0 56px;background:radial-gradient(900px 380px at 80% -10%,rgba(245,179,1,.14),transparent),radial-gradient(700px 320px at 0% 20%,rgba(230,57,70,.10),transparent)}
+.flag{display:flex;gap:4px;margin-bottom:22px}
+.flag i{display:block;width:34px;height:5px;border-radius:3px}
+.flag i:nth-child(1){background:var(--green)}.flag i:nth-child(2){background:var(--gold)}.flag i:nth-child(3){background:var(--red)}
+h1{font-family:'Archivo Black',sans-serif;font-size:clamp(38px,7vw,78px);line-height:1;letter-spacing:-1px;max-width:820px}
+h1 span{color:var(--gold)}
+.hero p{margin-top:20px;max-width:620px;color:#c9c8d0;font-size:18px}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:12px 20px;border-radius:999px;font-weight:600;font-size:15px;border:1px solid var(--line);background:var(--card);transition:.15s}
+.btn:hover{transform:translateY(-2px);border-color:#44444f}
+.btn.primary{background:var(--gold);color:#111;border-color:var(--gold)}
+.stats{display:flex;gap:34px;margin-top:38px;flex-wrap:wrap}
+.stats div b{display:block;font-family:'Archivo Black',sans-serif;font-size:28px;color:var(--gold)}
+.stats div span{font-size:13px;color:var(--mut)}
+section{padding:54px 0}
+h2{font-family:'Archivo Black',sans-serif;font-size:clamp(26px,4vw,38px);margin-bottom:8px}
+.sub{color:var(--mut);margin-bottom:26px}
+.tools{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:24px}
+.chip{padding:8px 16px;border-radius:999px;border:1px solid var(--line);background:transparent;color:var(--mut);font:inherit;font-size:14px;cursor:pointer}
+.chip.on{background:var(--txt);color:#111;border-color:var(--txt)}
+.search{margin-left:auto;padding:9px 16px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--txt);font:inherit;font-size:14px;min-width:220px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:20px}
+.vid{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;cursor:pointer;transition:.18s;text-align:left;color:inherit;font:inherit;padding:0}
+.vid:hover{transform:translateY(-4px);border-color:#4a4a58}
+.th{position:relative;aspect-ratio:16/9;background:#000;overflow:hidden}
+.th img{width:100%;height:100%;object-fit:cover;display:block}
+.play{position:absolute;inset:0;display:grid;place-items:center;background:linear-gradient(transparent 50%,rgba(0,0,0,.55))}
+.play::after{content:'';width:54px;height:54px;border-radius:50%;background:rgba(245,179,1,.95) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%23111' d='M9 6.5v11l9-5.5z'/%3E%3C/svg%3E") center/30px no-repeat;opacity:.0;transform:scale(.85);transition:.18s}
+.vid:hover .play::after{opacity:1;transform:scale(1)}
+.tag{position:absolute;top:10px;left:10px;font-size:11px;font-weight:600;background:var(--red);padding:3px 9px;border-radius:999px}
+.meta{padding:14px 16px 16px}
+.meta h3{font-size:15px;font-weight:600;line-height:1.35;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.meta p{font-size:12.5px;color:var(--mut);margin-top:8px}
+.more{display:block;margin:30px auto 0}
+.empty,.note{color:var(--mut);text-align:center;padding:30px 0}
+.svc,.social{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px}
+.soc{border:1px solid var(--line);background:var(--card);border-radius:16px;padding:26px;display:flex;flex-direction:column;gap:10px;transition:.18s}
+.soc:hover{transform:translateY(-4px)}
+.soc h3{font-family:'Archivo Black',sans-serif;font-size:20px}
+.soc p{color:var(--mut);font-size:14px;flex:1}
+.soc .h{color:var(--gold);font-weight:600;font-size:14px}
+.soc.tt:hover{border-color:#25f4ee}.soc.fb:hover{border-color:#1877f2}.soc.yt:hover{border-color:var(--red)}
+footer{border-top:1px solid var(--line);padding:34px 0;color:var(--mut);font-size:14px}
+.foot{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
+.lb{position:fixed;inset:0;background:rgba(0,0,0,.88);display:none;place-items:center;z-index:50;padding:20px}
+.lb.open{display:grid}
+.lb .box{width:min(960px,100%);position:relative}
+.lb .frame{aspect-ratio:16/9;width:100%;background:#000;border-radius:12px;overflow:hidden}
+.lb .frame.short{aspect-ratio:9/16;width:min(380px,100%);max-height:84vh;margin:0 auto}
+.lb iframe{width:100%;height:100%;border:0}
+.lb .x{position:absolute;top:-44px;right:0;background:none;border:0;color:#fff;font-size:30px;cursor:pointer}
+.lb .ttl{margin-top:12px;text-align:center;font-size:14px;color:#ccc}
+@media(max-width:640px){.nav nav{display:none}.search{margin-left:0;width:100%}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a href="#top" class="logo">DEFF<b>7</b> RECORDS</a>
+    <nav>
+      <a href="#services">Domaines</a>
+      <a href="#videos">Vidéos</a>
+      <a href="#reseaux">Réseaux</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap">
+      <div class="flag"><i></i><i></i><i></i></div>
+      <h1>Photo, vidéo et son <span>made in Sénégal</span></h1>
+      <p>Photographe, réalisation audiovisuelle et ingénierie du son au studio Deff 7 Records. Toutes nos publications YouTube apparaissent ici dès leur mise en ligne.</p>
+      <div class="cta">
+        <a class="btn primary" href="#videos">Voir les vidéos</a>
+        <a class="btn" href="https://www.youtube.com/@deff7records?sub_confirmation=1" target="_blank" rel="noopener">S'abonner sur YouTube</a>
+        <a class="btn" href="https://www.tiktok.com/@niangpro333" target="_blank" rel="noopener">TikTok</a>
+        <a class="btn" href="https://www.facebook.com/share/1LVRBh2Wpn/" target="_blank" rel="noopener">Facebook</a>
+      </div>
+      <div class="stats">
+        <div><b id="statCount">…</b><span>vidéos en ligne</span></div>
+        <div><b>3,4 K</b><span>abonnés YouTube</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="services">
+    <div class="wrap">
+      <h2>Nos domaines</h2>
+      <p class="sub">Trois métiers, une seule équipe, du studio au terrain.</p>
+      <div class="svc">
+        <div class="soc"><h3>Photographe</h3><p>Mariages, baptêmes, couverture d'événements : vos moments gardés en images soignées.</p></div>
+        <div class="soc"><h3>Audiovisuel</h3><p>Clips vidéo, couverture d'événements, séries et films, du tournage au montage.</p></div>
+        <div class="soc"><h3>Ingénieur du son</h3><p>Au studio Deff 7 Records : prise de son, voix off, mix et mastering.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="videos">
+    <div class="wrap">
+      <h2>Toutes les vidéos</h2>
+      <p class="sub">Synchronisées automatiquement avec la chaîne YouTube.</p>
+      <div class="tools">
+        <button class="chip on" data-f="all">Tout</button>
+        <button class="chip" data-f="video">Clips et séries</button>
+        <button class="chip" data-f="short">Shorts</button>
+        <input class="search" id="q" type="search" placeholder="Rechercher une vidéo…" aria-label="Rechercher">
+      </div>
+      <div class="grid" id="grid"></div>
+      <div class="empty" id="empty" hidden>Aucune vidéo ne correspond.</div>
+      <button class="btn more" id="more" hidden>Voir plus</button>
+      <p class="note" id="note" hidden></p>
+    </div>
+  </section>
+
+  <section id="reseaux">
+    <div class="wrap">
+      <h2>Suivez-nous partout</h2>
+      <p class="sub">Les coulisses, les extraits et les nouveautés.</p>
+      <div class="social">
+        <a class="soc tt" href="https://www.tiktok.com/@niangpro333" target="_blank" rel="noopener">
+          <h3>TikTok</h3><span class="h">@niangpro333</span>
+          <p>Extraits, tournages et moments forts en format court.</p><span>Voir le compte →</span>
+        </a>
+        <a class="soc yt" href="https://www.youtube.com/@deff7records?sub_confirmation=1" target="_blank" rel="noopener">
+          <h3>YouTube</h3><span class="h">@deff7records</span>
+          <p>Clips complets, cyphers et la série La Téranga.</p><span>S'abonner →</span>
+        </a>
+        <a class="soc fb" href="https://www.facebook.com/share/1LVRBh2Wpn/" target="_blank" rel="noopener">
+          <h3>Facebook</h3><span class="h">Deff 7 Records</span>
+          <p>Actualités du studio et annonces de sorties.</p><span>Voir la page →</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <h2>Travaillons ensemble</h2>
+      <p class="sub">Enregistrement, clip, série, promotion d'artiste : écrivez-nous.</p>
+      <a class="btn primary" href="mailto:deff7records@gmail.com">deff7records@gmail.com</a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <span>© <span id="yr"></span> Deff 7 Records. Tous droits réservés.</span>
+    <span>Studio professionnel · Sénégal</span>
+  </div>
+</footer>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Lecteur vidéo">
+  <div class="box">
+    <button class="x" id="lbx" aria-label="Fermer">×</button>
+    <div class="frame" id="lbf"></div>
+    <div class="ttl" id="lbt"></div>
+  </div>
+</div>
+
+<script>
+// Liste de secours : affichée si la fonction serveur n'est pas joignable (ex. ouverture du fichier en local).
+var FALLBACK=[
+ {id:'belEFjIOsvs',title:'( SI DIAAMA DJI REK ) avec 6CANA, ALFY, BEST BOY DG, 6.6.9 [New clip] directed by NIANG PRO',isShort:false},
+ {id:'jDtB_iI6oiA',title:'La Téranga : épisode 01',isShort:false},
+ {id:'AaNXiQugidU',title:'Cypher petite côte #1 (Lasgas, Young fif, Mc so, Black cana) directed by NIANG PRO',isShort:false},
+ {id:'IctQI9VirfA',title:'6 CANA : 6 laay doon (New clip) directed by Niang pro',isShort:false},
+ {id:'H2C2qSj_9Vs',title:'BFG : JiGéen nou Diambar (new clip) 8 mars',isShort:false},
+ {id:'5QroHdNCmMU',title:'Cypher Waanel sa talent #1 : Artistes de NDAYANE',isShort:false},
+ {id:'uZe5PFc_Nq8',title:'"Si Diaama Dji rk" avec 6CANA, ALFY, BMZO, IBZO, TAAL BI, MOMO',isShort:true},
+ {id:'fbRumf_HcZw',title:'La Téranga : Partie 01',isShort:true},
+ {id:'hY27JhO1Zl8',title:'Bonne fête à toutes les femmes',isShort:true},
+ {id:'Jo4JC8ayaIM',title:'NIANG PRO : sentiment tragique',isShort:true},
+ {id:'CbIKhFx0_Rk',title:'SA THIÉS vs ZARCO, mode Freestyle, battle hip hop',isShort:true},
+ {id:'EmvSKj3T2S0',title:'Ashs the Best "aras"',isShort:true}
+];
+var PAGE=24, all=[], filter='all', term='', shown=PAGE;
+var $=function(s){return document.querySelector(s)};
+document.getElementById('yr').textContent=new Date().getFullYear();
+
+function fmtViews(n){return n>=1000?(n/1000).toFixed(n>=10000?0:1).replace('.',',')+' K vues':n+' vues'}
+function fmtDate(d){if(!d)return'';var t=new Date(d);return isNaN(t)?'':t.toLocaleDateString('fr-FR',{day:'numeric',month:'short',year:'numeric'})}
+
+function render(){
+  var list=all.filter(function(v){
+    return (filter==='all'||(filter==='short')===!!v.isShort) &&
+           (!term||v.title.toLowerCase().indexOf(term)>-1);
+  });
+  var grid=$('#grid'); grid.textContent='';
+  list.slice(0,shown).forEach(function(v){
+    var b=document.createElement('button'); b.className='vid';
+    var th=document.createElement('div'); th.className='th';
+    var img=document.createElement('img'); img.loading='lazy'; img.alt='';
+    img.src='https://i.ytimg.com/vi/'+v.id+'/hqdefault.jpg'; th.appendChild(img);
+    var pl=document.createElement('div'); pl.className='play'; th.appendChild(pl);
+    if(v.isShort){var t=document.createElement('span');t.className='tag';t.textContent='SHORT';th.appendChild(t)}
+    var m=document.createElement('div'); m.className='meta';
+    var h=document.createElement('h3'); h.textContent=v.title;
+    var p=document.createElement('p'); p.textContent=[fmtDate(v.publishedAt),v.views?fmtViews(v.views):''].filter(Boolean).join(' · ');
+    m.appendChild(h); if(p.textContent)m.appendChild(p);
+    b.appendChild(th); b.appendChild(m);
+    b.addEventListener('click',function(){openVid(v)});
+    grid.appendChild(b);
+  });
+  $('#empty').hidden=list.length>0;
+  $('#more').hidden=list.length<=shown;
+}
+
+function openVid(v){
+  var f=$('#lbf'); f.className='frame'+(v.isShort?' short':'');
+  f.textContent='';
+  var i=document.createElement('iframe');
+  i.src='https://www.youtube-nocookie.com/embed/'+encodeURIComponent(v.id)+'?autoplay=1&rel=0';
+  i.allow='autoplay; encrypted-media; picture-in-picture; fullscreen'; i.allowFullscreen=true;
+  f.appendChild(i); $('#lbt').textContent=v.title; $('#lb').classList.add('open');
+}
+function closeVid(){$('#lb').classList.remove('open');$('#lbf').textContent=''}
+$('#lbx').onclick=closeVid;
+$('#lb').addEventListener('click',function(e){if(e.target===this)closeVid()});
+document.addEventListener('keydown',function(e){if(e.key==='Escape')closeVid()});
+
+document.querySelectorAll('.chip').forEach(function(c){
+  c.addEventListener('click',function(){
+    document.querySelectorAll('.chip').forEach(function(x){x.classList.remove('on')});
+    c.classList.add('on'); filter=c.dataset.f; shown=PAGE; render();
+  });
+});
+$('#q').addEventListener('input',function(){term=this.value.trim().toLowerCase();shown=PAGE;render()});
+$('#more').onclick=function(){shown+=PAGE;render()};
+
+function setData(vs,note){
+  all=vs; $('#statCount').textContent=vs.length; render();
+  if(note){var n=$('#note');n.textContent=note;n.hidden=false}
+}
+fetch('/api/videos')
+  .then(function(r){if(!r.ok)throw 0;return r.json()})
+  .then(function(d){setData(d.videos)})
+  .catch(function(){setData(FALLBACK,'Affichage d\'une sélection : la synchronisation automatique est active une fois le site en ligne.')});
+</script>
+</body>
+</html>
